@@ -11,7 +11,7 @@ Portfolio pessoal desenvolvido em **HTML/CSS/JS puro (zero frameworks)**, com fo
 ## 🛠️ Stack
 
 - **Frontend:** HTML5, CSS3 (custom properties, Grid/Flexbox), Vanilla JS (ES6+)
-- **Estilo:** Design system "cyber-metal" — tokens CSS, scanlines, tipografia híbrida (Orbitron + JetBrains Mono), sombras sólidas, zero border-radius
+- **Estilo:** Design system "cyber-metal" — tokens CSS, scanlines, tipografia híbrida (Rajdhani + JetBrains Mono), sombras sólidas, zero border-radius
 - **i18n:** PT/EN com troca dinâmica sem reload
 - **Deploy:** Vercel (static hosting, auto-deploy on push to main)
 - **Ferramentas:** Playwright (screenshots), GitHub Actions (opcional)

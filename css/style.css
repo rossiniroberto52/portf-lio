@@ -39,8 +39,8 @@
     --text-green: var(--phosphor);
 
     /* Tipografia */
-    --font-display: 'Rajdhani', 'Orbitron', 'Teko', sans-serif;
-    --font-mono: 'JetBrains Mono', 'Share Tech Mono', monospace;
+    --font-display: 'Rajdhani', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
 
     /* Espaçamento */
     --space-1: 8px;
@@ -50,9 +50,9 @@
     --space-5: 48px;
     --space-6: 64px;
 
-    /* Sombras Limpas */
-    --shadow-amber: 0 0 10px rgba(255, 176, 0, 0.15);
-    --shadow-black: 2px 2px 0px #000000;
+    /* Sombras sólidas */
+    --shadow-amber: 4px 4px 0px rgba(255, 176, 0, 0.15);
+    --shadow-black: 4px 4px 0px #000000;
 }
 
 /* ---------- Reset & Estrutura Minimalista ---------- */
@@ -97,7 +97,7 @@ body::before {
 a {
     text-decoration: none;
     color: inherit;
-    transition: color 0.15s ease, border-color 0.15s ease;
+    transition: color 80ms linear, border-color 80ms linear;
 }
 ul { list-style: none; }
 
@@ -171,7 +171,7 @@ h2.no-terminal-label::after {
 [data-reveal] { will-change: opacity, transform; }
 .reveal-ready [data-reveal]:not(.reveal-in) { opacity: 0; }
 .reveal-ready [data-reveal].reveal-in {
-    animation: reveal-fade 0.25s ease-out backwards;
+    animation: reveal-fade 80ms linear backwards;
     animation-delay: var(--reveal-delay, 0s);
 }
 @keyframes reveal-fade {
@@ -717,7 +717,7 @@ h1 {
     height: 6px;
     background: var(--amber);
     display: inline-block;
-    border-radius: 50% !important;
+    border-radius: 0 !important;
 }
 
 .gh-fallback {
@@ -1106,7 +1106,7 @@ footer p {
     background: var(--surface-1);
     border: 1px solid var(--border-line);
     padding: 20px;
-    transition: border-color 0.15s ease;
+    transition: border-color 80ms linear;
 }
 
 .looking-card:hover {
@@ -1131,7 +1131,7 @@ footer p {
     color: var(--amber);
     border-bottom: 1px solid currentColor;
     text-decoration: none;
-    transition: border-bottom-width 0.15s ease;
+    transition: border-bottom-width 80ms linear;
     overflow-wrap: anywhere;
 }
 
@@ -1143,8 +1143,8 @@ footer p {
 /* ============================================================ */
 /* HOME LAB / INFRAESTRUTURA — LEITURA TÉCNICA REFLEX            */
 /* Estética cyber-metal-ux-pro: zero border-radius, sombras       */
-/* rígidas, scanlines de sobreposição, display Orbitron/Syncopate */
-/* + dados JetBrains Mono/Fira Code, transições rápidas e secas.  */
+/* rígidas, scanlines de sobreposição, display Rajdhani          */
+/* + dados JetBrains Mono, transições rápidas e secas.           */
 /* ============================================================ */
 .homelab-wrap {
     background: var(--surface-1);
@@ -1201,7 +1201,7 @@ footer p {
 
 .hl-tag {
     display: inline-block;
-    font-family: 'Orbitron', 'Syncopate', sans-serif;
+    font-family: var(--font-display);
     font-size: 0.62rem;
     letter-spacing: 0.28em;
     color: var(--amber);
@@ -1213,7 +1213,7 @@ footer p {
 }
 
 .hl-title {
-    font-family: 'Orbitron', 'Syncopate', sans-serif;
+    font-family: var(--font-display);
     font-weight: 800;
     font-size: clamp(1.4rem, 3vw, 2rem);
     letter-spacing: 0.16em;
@@ -1235,7 +1235,7 @@ footer p {
 
 .hl-sub {
     display: block;
-    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-family: var(--font-mono);
     font-size: 0.7rem;
     color: var(--text-muted);
     max-width: 640px;
@@ -1253,16 +1253,16 @@ footer p {
     align-items: start;
 }
 
-/* painéis com sombra rígida 2px/2px preta */
+/* painéis com sombra rígida 4px/4px */
 .hl-panel {
     background: var(--void-black);
     border: 1px solid var(--border-line);
-    box-shadow: 2px 2px 0 var(--surface-3);
-    transition: border-color 0.12s linear, box-shadow 0.12s linear;
+    box-shadow: 4px 4px 0 var(--surface-3);
+    transition: border-color 80ms linear, box-shadow 80ms linear;
 }
 .hl-panel:hover {
     border-color: var(--amber);
-    box-shadow: 2px 2px 0 var(--amber);
+    box-shadow: 4px 4px 0 rgba(255, 176, 0, 0.15);
 }
 
 .hl-panel-bar {
@@ -1272,7 +1272,7 @@ footer p {
     padding: 8px 12px;
     background: var(--surface-1);
     border-bottom: 1px solid var(--border-line);
-    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-family: var(--font-mono);
     font-size: 0.62rem;
     letter-spacing: 0.12em;
     color: var(--text-muted);
@@ -1297,7 +1297,7 @@ footer p {
 
 .hl-panel-body {
     padding: 18px 20px;
-    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-family: var(--font-mono);
     color: var(--text-primary);
     overflow: auto;
 }
@@ -1309,18 +1309,18 @@ footer p {
     display: block;
     border: 1px solid var(--border-line);
     background: var(--void-black);
-    box-shadow: 2px 2px 0 var(--surface-3);
-    transition: border-color 0.12s linear, box-shadow 0.12s linear;
+    box-shadow: 4px 4px 0 var(--surface-3);
+    transition: border-color 80ms linear, box-shadow 80ms linear;
 }
 .hl-topology:hover .hl-net-svg {
     border-color: var(--amber);
-    box-shadow: 2px 2px 0 var(--amber);
+    box-shadow: 4px 4px 0 rgba(255, 176, 0, 0.15);
 }
 
 /* legenda */
 .hl-legend {
     margin-top: 14px;
-    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-family: var(--font-mono);
     font-size: 0.62rem;
     color: var(--text-muted);
     display: flex;
@@ -1358,12 +1358,12 @@ footer p {
 .hl-specs-table {
     width: 100%;
     border-collapse: collapse;
-    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-family: var(--font-mono);
     font-size: 0.72rem;
 }
 .hl-specs-table tr {
     border-bottom: 1px solid var(--border-line);
-    transition: background 0.12s linear;
+    transition: background 80ms linear;
 }
 .hl-specs-table tr:hover { background: var(--surface-2); }
 .hl-specs-table td {
@@ -1381,10 +1381,10 @@ footer p {
 }
 .hl-specs-table td:last-child {
     color: var(--text-primary);
-    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-family: var(--font-mono);
 }
 .hl-mono {
-    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-family: var(--font-mono);
     color: var(--phosphor);
     letter-spacing: 0.04em;
 }
@@ -1399,7 +1399,7 @@ footer p {
     padding: 10px 12px;
     border: 1px solid var(--border-line);
     background: var(--surface-2);
-    transition: border-color 0.12s linear, background 0.12s linear;
+    transition: border-color 80ms linear, background 80ms linear;
     position: relative;
 }
 .hl-svc:hover {
@@ -1408,7 +1408,7 @@ footer p {
 }
 .hl-svc-name {
     display: block;
-    font-family: 'Orbitron', 'Syncopate', sans-serif;
+    font-family: var(--font-display);
     font-size: 0.78rem;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -1417,7 +1417,7 @@ footer p {
 }
 .hl-svc-tag {
     display: inline-block;
-    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-family: var(--font-mono);
     font-size: 0.6rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -1451,11 +1451,11 @@ footer p {
     border: 1px solid var(--border-line);
     background: var(--surface-2);
     margin-bottom: 10px;
-    transition: border-color 0.12s linear;
+    transition: border-color 80ms linear;
 }
 .hl-ops-block:hover { border-color: var(--amber); }
 .hl-ops-k {
-    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-family: var(--font-mono);
     font-size: 0.7rem;
     color: var(--amber);
     letter-spacing: 0.08em;
@@ -1499,7 +1499,7 @@ footer p {
         padding: 20px;
         gap: 12px;
         transform: translateX(100%);
-        transition: transform 0.25s ease;
+        transition: transform 80ms linear;
         z-index: 999;
     }
     .nav-links.open {
