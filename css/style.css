@@ -977,7 +977,7 @@ h1 {
 .t-dot {
     width: 8px;
     height: 8px;
-    border-radius: 50% !important;
+    border-radius: 0 !important;
 }
 .t-dot.t-r { background: #ef4444; }
 .t-dot.t-y { background: var(--amber); }
