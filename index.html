@@ -120,17 +120,36 @@
     <section id="trajectory" class="section">
         <div class="container">
             <h2 data-i18n="trajectory.h2">Trajetória</h2>
-            <div class="timeline">
-                            <div class="timeline-item" data-reveal>
+
+            <!-- TRACK 1: CREMEPE -->
+            <div class="timeline-track" data-track="cremepe">
+                <header class="track-header">
+                    <img class="track-logo" src="./assets/imgs/cremepe.svg" alt="CREMEPE" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';">
+                    <span class="track-logo-fallback" style="display:none; align-items:center; justify-content:center; width:22px; height:22px; background:var(--amber); color:var(--void-black); font-family:var(--font-mono); font-size:0.55rem; font-weight:700; border-radius:2px;">CR</span>
+                    <span class="track-badge track-badge--amber" data-i18n="track.cremepe">[ CREMEPE ]</span>
+                </header>
+                <div class="timeline">
+                            <div class="timeline-item current" data-reveal>
                                 <div class="timeline-dot"></div>
                                 <div class="timeline-date" data-i18n="t6.date">12/2026 - Presente</div>
                                 <div class="timeline-content">
                                     <h3 data-i18n="t6.title">Estagiário de Suporte de TI</h3>
                                     <span class="company" data-i18n="t6.company">CREMEPE</span>
+                                    <span class="badge-atual" data-i18n="badge.atual">● ATUAL</span>
                                     <p data-i18n="t6.desc">Suporte técnico de infraestrutura e atendimento a usuários. Gestão de ativos de TI, manutenção de rede, configuração de estações de trabalho e suporte remoto/presencial.</p>
                                 </div>
                             </div>
+                </div>
+            </div>
 
+            <!-- TRACK 2: EJ UNICAP -->
+            <div class="timeline-track" data-track="ejunicap">
+                <header class="track-header">
+                    <img class="track-logo" src="./assets/imgs/ejunicap.jpg" alt="EJ UNICAP" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';">
+                    <span class="track-logo-fallback" style="display:none; align-items:center; justify-content:center; width:22px; height:22px; background:var(--text-muted); color:var(--void-black); font-family:var(--font-mono); font-size:0.55rem; font-weight:700; border-radius:2px;">EJ</span>
+                    <span class="track-badge track-badge--muted" data-i18n="track.ejunicap">[ EJ UNICAP ]</span>
+                </header>
+                <div class="timeline">
                             <div class="timeline-item" data-reveal>
                                 <div class="timeline-dot"></div>
                                 <div class="timeline-date" data-i18n="t1.date">2026.2 - Out/2026</div>
@@ -160,8 +179,11 @@
                                     <p data-i18n="t3.desc">Desenvolvimento de soluções para clientes em Java e Spring Boot. Entregas: sistema com gateway de pagamento (AbacatePay) e tratamento de NFS-e.</p>
                                 </div>
                             </div>
-                            </div>
+                </div>
+            </div>
 
+            <!-- MARCOS -->
+            <div class="timeline-milestones">
                 <div class="timeline-item" data-reveal>
                     <div class="timeline-dot"></div>
                     <div class="timeline-date" data-i18n="t4.date">2025 - 2028</div>
@@ -181,8 +203,8 @@
                         <p data-i18n="t5.desc">Desenvolvimento dos fundamentos de lógica de programação e primeiros projetos práticos em Java e automação.</p>
                     </div>
                 </div>
-
             </div>
+
         </div>
     </section>
 
@@ -1432,6 +1454,9 @@
                 "t6.title": "Estagiário de Suporte de TI",
                 "t6.company": "CREMEPE",
                 "t6.desc": "Suporte técnico de infraestrutura e atendimento a usuários. Gestão de ativos de TI, manutenção de rede, configuração de estações de trabalho e suporte remoto/presencial.",
+                "track.cremepe": "CREMEPE",
+                "track.ejunicap": "EJ UNICAP",
+                "badge.atual": "● ATUAL",
                 "projects.h2": "Projetos Selecionados",
                 "p1.desc": "Backend para plataforma educacional digital. Arquitetura robusta utilizando Java, Spring Boot e PostgreSQL. Integração de APIs e modelagem de banco de dados.",
                 "p2.desc": "Engine 2D desenvolvida do zero (from scratch) em C++. Foco em arquitetura de baixo nível, gerenciamento manual de memória, loop de jogo otimizado e renderização de sprites.",
@@ -1592,6 +1617,9 @@
                 "t6.title": "IT Support Intern",
                 "t6.company": "CREMEPE",
                 "t6.desc": "Technical infrastructure support and user assistance. IT asset management, network maintenance, workstation configuration, and remote/on-site support.",
+                "track.cremepe": "CREMEPE",
+                "track.ejunicap": "EJ UNICAP",
+                "badge.atual": "● CURRENT",
                 "projects.h2": "Selected Projects",
                 "p1.desc": "Backend for a digital education platform. Robust architecture using Java, Spring Boot, and PostgreSQL. API integration and database modeling.",
                 "p2.desc": "2D engine built from scratch in C++. Focused on low-level architecture, manual memory management, an optimized game loop, and sprite rendering.",

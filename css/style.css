@@ -568,6 +568,135 @@ h1 {
     }
 }
 
+/* ---------- Timeline Tracks (Cyber-Metal UX) ---------- */
+.timeline-track {
+    margin-bottom: 40px;
+}
+
+.timeline-track:last-of-type {
+    margin-bottom: 24px;
+}
+
+.track-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+    padding-left: 4px;
+    flex-wrap: wrap;
+}
+
+.track-logo {
+    height: 22px;
+    width: auto;
+    filter: grayscale(1) opacity(0.5);
+    transition: filter 200ms ease;
+}
+.track-logo:hover {
+    filter: grayscale(0) opacity(1);
+}
+
+.track-logo-fallback {
+    flex-shrink: 0;
+}
+
+.track-badge {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding: 4px 10px;
+    border: 1px solid;
+    border-radius: 3px;
+    white-space: nowrap;
+    line-height: 1;
+}
+
+.track-badge--amber {
+    color: var(--amber);
+    border-color: var(--amber);
+    background: rgba(255, 176, 0, 0.08);
+}
+
+.track-badge--muted {
+    color: var(--text-muted);
+    border-color: var(--text-muted);
+    background: rgba(224, 220, 211, 0.06);
+}
+
+/* Current item highlight */
+.timeline-item.current .timeline-dot {
+    background: var(--amber);
+    border-color: var(--amber);
+    box-shadow: 0 0 0 2px var(--void-black), 0 0 8px var(--amber);
+}
+
+.timeline-item.current .timeline-content {
+    border-color: var(--amber);
+    box-shadow: inset 0 0 0 1px var(--amber);
+}
+
+.timeline-item.current .timeline-content:hover {
+    border-color: var(--amber);
+    box-shadow: inset 0 0 0 1px var(--amber), 0 0 12px rgba(255, 176, 0, 0.15);
+}
+
+/* ATUAL badge */
+.badge-atual {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.6rem;
+    font-weight: 700;
+    color: var(--amber);
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+}
+
+.badge-atual::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background: var(--amber);
+    border-radius: 50%;
+    animation: pulse-amber 1.8s ease-in-out infinite;
+}
+
+@keyframes pulse-amber {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.55; transform: scale(0.9); }
+}
+
+/* Milestones - keep existing style but ensure separation */
+.timeline-milestones {
+    margin-top: 8px;
+}
+
+/* Responsive */
+@media (max-width: 760px) {
+    .track-header {
+        gap: 8px;
+        margin-bottom: 12px;
+    }
+    .track-badge {
+        font-size: 0.6rem;
+        padding: 3px 8px;
+    }
+    .track-logo {
+        height: 20px;
+    }
+    .badge-atual {
+        font-size: 0.55rem;
+        margin-left: 6px;
+    }
+    .badge-atual::before {
+        width: 5px;
+        height: 5px;
+    }
+}
+
 /* ---------- Projects ---------- */
 .project-grid {
     display: grid;
