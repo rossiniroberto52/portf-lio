@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@700&family=JetBrains+Mono:wght@400;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Portfólio | Roberto Rossini - Backend Developer">
     <meta property="og:description" content="Estudante de Ciência da Computação na UNICAP. Backend Developer com foco em Java, Spring Boot, PostgreSQL. Em busca de estágio em desenvolvimento backend.">
@@ -123,6 +123,16 @@
             <div class="timeline">
                             <div class="timeline-item" data-reveal>
                                 <div class="timeline-dot"></div>
+                                <div class="timeline-date" data-i18n="t6.date">12/2026 - Presente</div>
+                                <div class="timeline-content">
+                                    <h3 data-i18n="t6.title">Estagiário de Suporte de TI</h3>
+                                    <span class="company" data-i18n="t6.company">CREMEPE</span>
+                                    <p data-i18n="t6.desc">Suporte técnico de infraestrutura e atendimento a usuários. Gestão de ativos de TI, manutenção de rede, configuração de estações de trabalho e suporte remoto/presencial.</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item" data-reveal>
+                                <div class="timeline-dot"></div>
                                 <div class="timeline-date" data-i18n="t1.date">2026.2 - Out/2026</div>
                                 <div class="timeline-content">
                                     <h3 data-i18n="t1.title">Gerente de Computação</h3>
@@ -199,6 +209,7 @@
                                     <span>Java</span><span>Spring Boot</span><span>PostgreSQL</span>
                                 </div>
                                 <a href="https://github.com/orgs/jcpm-eduverse/repositories" class="link-arrow" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Ver no GitHub &rarr;</a>
+                                <button class="btn-case" onclick="openCaseStudy('eduverse')" data-i18n="case.btn">Case Study</button>
                             </div>
                         </article>
 
@@ -232,6 +243,7 @@
                                     <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>CRM/ERP</span>
                                 </div>
                                 <a href="https://github.com/EJUnicap-org/api-intern-platform" class="link-arrow" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Ver no GitHub &rarr;</a>
+                                <button class="btn-case" onclick="openCaseStudy('ejplatform')" data-i18n="case.btn">Case Study</button>
                             </div>
                         </article>
 
@@ -269,6 +281,7 @@
                                     <span>Python</span><span>Telegram</span><span>RAG</span><span>LLM</span><span>Docker</span>
                                 </div>
                                 <a href="https://github.com/rossiniroberto52/agente_telegram_ej" class="link-arrow" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Ver no GitHub &rarr;</a>
+                                <button class="btn-case" onclick="openCaseStudy('telegrambot')" data-i18n="case.btn">Case Study</button>
                             </div>
                         </article>
 
@@ -302,6 +315,7 @@
                                     <span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>JWT</span><span>Docker</span>
                                 </div>
                                 <a href="https://github.com/Veloce-Rent-a-Car/Veloce-Rent-a-Car" class="link-arrow" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Ver no GitHub &rarr;</a>
+                                <button class="btn-case" onclick="openCaseStudy('carrental')" data-i18n="case.btn">Case Study</button>
                             </div>
                         </article>
 
@@ -345,6 +359,7 @@
                             <span>C++</span><span>SDL/OpenGL</span><span>Systems Programming</span>
                             </div>
                                 <a href="https://github.com/rossiniroberto52/gameengine-renew" class="link-arrow" target="_blank" rel="noopener noreferrer" data-i18n="link.githubcode">Ver Código no GitHub &rarr;</a>
+                                <button class="btn-case" onclick="openCaseStudy('gameengine')" data-i18n="case.btn">Case Study</button>
                             </div>
                         </article>
 
@@ -360,6 +375,7 @@
                             <span>Game Dev</span><span>Unity</span><span>C#</span>
                             </div>
                                 <a href="https://globalgamejam.org/games/2026/dont-let-it-fall-1" class="link-arrow" target="_blank" rel="noopener noreferrer" data-i18n="link.ggj">Ver Projeto na GGJ &rarr;</a>
+                                <button class="btn-case" onclick="openCaseStudy('dontletitfall')" data-i18n="case.btn">Case Study</button>
                             </div>
                         </article>
 
@@ -375,6 +391,7 @@
                                     <span>Python</span><span>Taichi Lang</span><span>GPU Computing</span><span>High Performance</span><span>Physics</span>
                                 </div>
                                 <a href="https://github.com/rossiniroberto52/audity-sim.git" class="link-arrow" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Ver no GitHub &rarr;</a>
+                                <button class="btn-case" onclick="openCaseStudy('auditysim')" data-i18n="case.btn">Case Study</button>
                             </div>
                         </article>
 
@@ -390,6 +407,7 @@
                                     <span>C++</span><span>Python</span><span>Pandas</span><span>Physics</span>
                                 </div>
                                 <a href="https://github.com/rossiniroberto52/Orbital-Maneuver-Solver" class="link-arrow" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Ver no GitHub &rarr;</a>
+                                <button class="btn-case" onclick="openCaseStudy('orbital')" data-i18n="case.btn">Case Study</button>
                             </div>
                         </article>
 
@@ -405,6 +423,7 @@
                                     <span>C</span><span>Assembly x86_64</span><span>Linux</span>
                                 </div>
                                 <a href="https://github.com/rossiniroberto52/Quartz-LANG-AND-COMPILER" class="link-arrow" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Ver no GitHub &rarr;</a>
+                                <button class="btn-case" onclick="openCaseStudy('quartz')" data-i18n="case.btn">Case Study</button>
                             </div>
                         </article>
 
@@ -420,6 +439,7 @@
                                     <span>Python</span><span>Taichi Lang</span><span>GPU Computing</span><span>C/C++</span><span>Physics</span>
                                 </div>
                                 <a href="https://github.com/rossiniroberto52/tunel-de-vento" class="link-arrow" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Ver no GitHub &rarr;</a>
+                                <button class="btn-case" onclick="openCaseStudy('windtunnel')" data-i18n="case.btn">Case Study</button>
                             </div>
                         </article>
 
@@ -448,6 +468,7 @@
                                     <span>Python</span><span>FastAPI</span><span>SymPy</span><span>React</span><span>LaTeX</span>
                                 </div>
                                 <a href="https://github.com/rossiniroberto52/calc-visualizer" class="link-arrow" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Ver no GitHub &rarr;</a>
+                                <button class="btn-case" onclick="openCaseStudy('calcvisualizer')" data-i18n="case.btn">Case Study</button>
                             </div>
                         </article>
 
@@ -477,6 +498,7 @@
                                     <span>C++</span><span>LLM</span><span>Systems Programming</span><span>mmap</span>
                                 </div>
                                 <a href="https://github.com/rossiniroberto52/llm-model-by-scratch.git" class="link-arrow" target="_blank" rel="noopener noreferrer" data-i18n="link.github">Ver no GitHub &rarr;</a>
+                                <button class="btn-case" onclick="openCaseStudy('llmengine')" data-i18n="case.btn">Case Study</button>
                             </div>
                         </article>
 
@@ -680,6 +702,21 @@
             <div class="container">
                 <h2 data-i18n="certificates.h2" class="no-terminal-label">Reconhecimentos & Certificados</h2>
             <div class="cert-grid">
+
+                <article class="cert-card" data-reveal>
+                                    <div class="cert-image">
+                                        <img src="./assets/imgs/certificado-cremepe.jpg" alt="Certificado Estágio CREMEPE" class="clickable-img" onclick="openModal(this.src)" loading="lazy">
+                                    </div>
+                    <div class="cert-info">
+                        <h3 data-i18n="c4.title">Estágio de Suporte de TI - CREMEPE</h3>
+                        <p><strong data-i18n="cert.emissor">Emissor:</strong> Conselho Regional de Medicina do Estado de Pernambuco (CREMEPE)</p>
+                        <p><strong>Data:</strong> 12/2026 - Presente</p>
+                        <p data-i18n-html="c4.desc">Estágio em suporte técnico de TI: infraestrutura, atendimento a usuários, gestão de ativos, manutenção de rede e configuração de estações de trabalho.</p>
+                        <div class="tags">
+                            <span data-i18n="tag.ti">Suporte TI</span><span data-i18n="tag.infra">Infraestrutura</span><span data-i18n="tag.estagio">Estágio</span>
+                        </div>
+                    </div>
+                </article>
 
                 <article class="cert-card" data-reveal>
                                     <div class="cert-image">
@@ -915,6 +952,32 @@
                         <p data-i18n="looking.contact.p">Email: <a href="mailto:rossiniroberto52@gmail.com">rossiniroberto52@gmail.com</a><br>LinkedIn: <a href="https://linkedin.com/in/rossini-roberto" target="_blank" rel="noopener noreferrer">linkedin.com/in/rossini-roberto</a><br>WhatsApp: <a href="https://wa.me/5581989922827" target="_blank" rel="noopener noreferrer">+55 81 98992-2827</a></p>
                     </div>
                 </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrap" data-reveal>
+                    <h3 data-i18n="contact.form.h3">Envie uma mensagem</h3>
+                    <form class="contact-form" id="contactForm" action="mailto:rossiniroberto52@gmail.com" method="GET" enctype="text/plain">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cfName" data-i18n="contact.form.name">Nome</label>
+                                <input type="text" id="cfName" name="name" required placeholder="Seu nome">
+                            </div>
+                            <div class="form-group">
+                                <label for="cfEmail" data-i18n="contact.form.email">Email</label>
+                                <input type="email" id="cfEmail" name="email" required placeholder="seu@email.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="cfSubject" data-i18n="contact.form.subject">Assunto</label>
+                            <input type="text" id="cfSubject" name="subject" required placeholder="Assunto da mensagem">
+                        </div>
+                        <div class="form-group">
+                            <label for="cfMessage" data-i18n="contact.form.message">Mensagem</label>
+                            <textarea id="cfMessage" name="message" rows="5" required placeholder="Escreva sua mensagem..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" data-i18n="contact.form.send">Enviar Mensagem</button>
+                    </form>
+                </div>
             </div>
         </section>
 
@@ -939,6 +1002,18 @@
         <img class="modal-content" id="modalImg" alt="Visualização em Tela Cheia">
     </div>
 
+    <!-- Case Study Modal -->
+    <div id="caseModal" class="case-modal" onclick="closeCaseModal(event)">
+        <div class="case-modal-content" onclick="event.stopPropagation()">
+            <button class="case-modal-close" onclick="closeCaseModal()" aria-label="Fechar">&times;</button>
+            <h2 class="case-modal-title" id="caseTitle"></h2>
+            <p class="case-modal-subtitle" id="caseSubtitle"></p>
+            <div id="caseBody"></div>
+            <div class="case-tags" id="caseTags"></div>
+            <div class="case-links" id="caseLinks"></div>
+        </div>
+    </div>
+
     <script>
         function openModal(src) {
             document.getElementById('imageModal').style.display = "flex";
@@ -948,6 +1023,207 @@
         function closeModal() {
             document.getElementById('imageModal').style.display = "none";
         }
+    </script>
+
+    <script>
+        // ===== Case Study Data =====
+        const caseStudies = {
+            eduverse: {
+                title: 'Eduverse Platform',
+                subtitle: 'Backend · Java · Spring Boot · PostgreSQL',
+                problem: 'Plataforma educacional precisava de backend robusto para gerenciar cursos, alunos, matrículas e conteúdo digital com alta disponibilidade.',
+                solution: 'Arquitetura de API RESTful em Java 17 + Spring Boot 3 com PostgreSQL. Modelagem relacional normalizada, integração com APIs externas de pagamento e autenticação JWT.',
+                stack: ['Java 17', 'Spring Boot 3', 'PostgreSQL', 'JWT', 'Docker', 'Maven'],
+                challenges: 'Modelagem de relacionamentos complexos (cursos ↔ módulos ↔ aulas ↔ alunos), controle de acesso por role (admin/instrutor/aluno), e otimização de queries para listagens paginadas.',
+                results: 'API completa com endpoints para CRUD de cursos, matrículas, progresso do aluno e certificados. Documentação Swagger/OpenAPI integrada.',
+                links: [
+                    { label: 'GitHub Org', url: 'https://github.com/orgs/jcpm-eduverse/repositories' }
+                ]
+            },
+            ejplatform: {
+                title: 'Plataforma Interna EJUNICAP',
+                subtitle: 'Backend · Python · FastAPI · PostgreSQL · AsyncIO',
+                problem: 'A Empresa Júnior precisava centralizar gestão de demandas, clientes e projetos em uma única plataforma interna, substituindo planilhas dispersas.',
+                solution: 'API RESTful assíncrona com FastAPI + PostgreSQL. Modelagem de banco para demandas (tickets), clientes (CRM) e projetos (tracking). AsyncIO para queries não-bloqueantes.',
+                stack: ['Python', 'FastAPI', 'PostgreSQL', 'AsyncIO', 'SQLAlchemy', 'Docker'],
+                challenges: 'Concorrência em operações simultâneas de demandas, migração de dados legados de planilhas, e autenticação por perfil (consultor/gerente/admin).',
+                results: 'Plataforma em produção rodando a operação diária da EJ. Redução de ~70% no tempo de gestão de demandas. Base para futuras integrações com o agente Telegram.',
+                links: [
+                    { label: 'GitHub', url: 'https://github.com/EJUnicap-org/api-intern-platform' }
+                ]
+            },
+            telegrambot: {
+                title: 'Agente Telegram EJ',
+                subtitle: 'AI · Python · RAG · LLM · Chroma · Docker',
+                problem: 'Conhecimento da EJ Unicap estava disperso em documentos, mensagens e arquivos. Membros novos não conseguiam encontrar informações rapidamente.',
+                solution: 'Bot de Telegram com RAG (Retrieval-Augmented Generation) que indexa documentos da EJ em vector DB (Chroma) e usa LLM local (Ollama) para responder perguntas contextualizadas.',
+                stack: ['Python', 'Telegram Bot API', 'RAG', 'Chroma', 'Ollama', 'Docker'],
+                challenges: 'Chunking eficiente de documentos heterogêneos, escolha de embeddings para português, e latência de resposta do LLM local em hardware limitado.',
+                results: 'Central de conhecimento acessível 24/7 via Telegram. Redução significativa em perguntas repetitivas no grupo. Base para automação de FAQ da EJ.',
+                links: [
+                    { label: 'GitHub', url: 'https://github.com/rossiniroberto52/agente_telegram_ej' }
+                ]
+            },
+            carrental: {
+                title: 'CarRental API (Veloce)',
+                subtitle: 'Backend · Java 17 · Spring Boot 3 · PostgreSQL · JWT',
+                problem: 'Sistema de locação de veículos precisava de API completa para gestão de frota, reservas, pagamentos e autenticação de usuários.',
+                solution: 'API RESTful em Java 17 + Spring Boot 3 com autenticação JWT, gestão de veículos, reservas com controle de disponibilidade e integração com gateway de pagamento.',
+                stack: ['Java 17', 'Spring Boot 3', 'PostgreSQL', 'JWT', 'Docker', 'Maven', 'Swagger'],
+                challenges: 'Controle de concorrência em reservas simultâneas do mesmo veículo, validação de disponibilidade em tempo real, e segurança de endpoints com roles (admin/user).',
+                results: 'API completa e documentada com Swagger. Deploy via Docker Compose. Testes de integração com Testcontainers. Projeto acadêmico avaliado com nota máxima.',
+                links: [
+                    { label: 'GitHub', url: 'https://github.com/Veloce-Rent-a-Car/Veloce-Rent-a-Car' }
+                ]
+            },
+            gameengine: {
+                title: 'Custom 2D Game Engine',
+                subtitle: 'Systems · C++17 · SDL2 · ECS · Manual Memory',
+                problem: 'Entender como engines de jogos funcionam internamente — game loop, renderização, gerenciamento de memória e arquitetura ECS.',
+                solution: 'Engine 2D do zero em C++17 com SDL2 para renderização. Arquitetura ECS (Entity-Component-System) para gerenciamento de entidades. Game loop otimizado com delta time fixo.',
+                stack: ['C++17', 'SDL2', 'ECS Architecture', 'Manual Memory Management'],
+                challenges: 'Gerenciamento manual de memória sem vazamentos, implementação de sprite batching para performance, e sistema de colisão AABB eficiente.',
+                results: 'Engine funcional com renderização de sprites, sistema de input, física básica (gravidade + colisão) e game loop estável a 60 FPS. Base para futuros projetos de game dev.',
+                links: [
+                    { label: 'GitHub', url: 'https://github.com/rossiniroberto52/gameengine-renew' }
+                ]
+            },
+            dontletitfall: {
+                title: "Don't Let It Fall (GGJ 2026)",
+                subtitle: 'Game Dev · Unity · C# · Team of 5 · 48h',
+                problem: 'Criar um jogo completo em 48 horas para a Global Game Jam 2026 com o tema "Mask/Máscara".',
+                solution: 'Jogo 2D sobre um mundo distópico onde máscaras escondem a verdade. Mecânicas de plataforma com elementos de puzzle e narrativa ambiental.',
+                stack: ['Unity', 'C#', 'Aseprite', 'Git', 'Team of 5'],
+                challenges: 'Escopo realista para 48h, coordenação de equipe multidisciplinar (dev/art/sound/design), e polimento final sob pressão de tempo.',
+                results: 'Vencedor nas categorias "Melhor Visual" e "Melhor Jogo da Jam" na sede Poli UPE. Jogo completo e jogável publicado na Global Game Jam.',
+                links: [
+                    { label: 'GGJ Page', url: 'https://globalgamejam.org/games/2026/dont-let-it-fall-1' }
+                ]
+            },
+            auditysim: {
+                title: 'Audity-sim',
+                subtitle: 'Physics · Python · Taichi Lang · GPU Computing',
+                problem: 'Simular propagação acústica 2D em tempo real para visualização de ondas sonoras e análise de ambientes.',
+                solution: 'Simulador de ondas acústicas 2D com solver de equação de onda discretizada, acelerado por GPU via Taichi Lang para performance em tempo real.',
+                stack: ['Python', 'Taichi Lang', 'GPU Computing', 'NumPy', 'Matplotlib'],
+                challenges: 'Estabilidade numérica do solver de onda, condições de contorno absorventes, e performance para grid de alta resolução em GPU.',
+                results: 'Simulação em tempo real de propagação acústica com visualização interativa. Suporte a obstáculos e múltiplas fontes sonoras.',
+                links: [
+                    { label: 'GitHub', url: 'https://github.com/rossiniroberto52/audity-sim' }
+                ]
+            },
+            orbital: {
+                title: 'Orbital Maneuver Solver',
+                subtitle: 'Physics · C++ · Python · Numerical Simulation',
+                problem: 'Calcular manobras de pouso (Suicide Burn) com precisão numérica, considerando massa variável e arrasto gravitacional não-uniforme.',
+                solution: 'Ferramenta de simulação numérica em C++ para cálculo de trajetórias de pouso, com pipeline de visualização de telemetria em Python (Pandas + Matplotlib).',
+                stack: ['C++', 'Python', 'Pandas', 'Matplotlib', 'Numerical Methods'],
+                challenges: 'Precisão numérica em integração de equações diferenciais, modelagem de massa variável (consumo de combustível), e visualização clara de dados de telemetria.',
+                results: 'Simulador capaz de calcular perfis de pouso otimizados com visualização gráfica de altitude, velocidade e aceleração ao longo do tempo.',
+                links: [
+                    { label: 'GitHub', url: 'https://github.com/rossiniroberto52/Orbital-Maneuver-Solver' }
+                ]
+            },
+            quartz: {
+                title: 'Quartz Compiler',
+                subtitle: 'Systems · C · Assembly x86_64 · Compiler Design',
+                problem: 'Construir um compilador nativo do zero para entender como linguagens de programação funcionam em baixo nível.',
+                solution: 'Compilador em C puro que traduz código estruturado direto para Assembly x86_64. Tabela de símbolos plana (cache-friendly) e controle de fluxo com curto-circuito lógico no hardware.',
+                stack: ['C', 'Assembly x86_64', 'Linux', 'Compiler Design'],
+                challenges: 'Parsing de expressões com precedência correta, geração de código Assembly otimizado, e gerenciamento de escopo léxico com tabela de símbolos eficiente.',
+                results: 'Compilador funcional capaz de compilar programas com variáveis, operações aritméticas, controle de fluxo (if/while) e chamadas de função para Assembly x86_64.',
+                links: [
+                    { label: 'GitHub', url: 'https://github.com/rossiniroberto52/Quartz-LANG-AND-COMPILER' }
+                ]
+            },
+            windtunnel: {
+                title: 'Wind Tunnel Simulator',
+                subtitle: 'Physics · Python · Taichi Lang · Lattice Boltzmann',
+                problem: 'Simular escoamento de fluidos 2D em tempo real para visualização de padrões de fluxo e otimização de perfis aerodinâmicos.',
+                solution: 'Simulador de fluidos 2D usando método de Lattice Boltzmann (LBM) para alta precisão, acelerado por GPU com Taichi Lang.',
+                stack: ['Python', 'Taichi Lang', 'GPU Computing', 'Lattice Boltzmann', 'C/C++'],
+                challenges: 'Implementação correta do método LBM, condições de contorno para obstáculos, e performance para simulação em tempo real com visualização interativa.',
+                results: 'Simulador interativo de túnel de vento com visualização de campo de velocidade, pressão e vorticidade. Suporte a perfis aerodinâmicos customizáveis.',
+                links: [
+                    { label: 'GitHub', url: 'https://github.com/rossiniroberto52/tunel-de-vento' }
+                ]
+            },
+            calcvisualizer: {
+                title: 'Calc Visualizer',
+                subtitle: 'Fullstack · Python · FastAPI · SymPy · React · LaTeX',
+                problem: 'Ferramenta para visualizar e resolver expressões matemáticas simbolicamente, com gráficos 2D e 3D interativos.',
+                solution: 'Notebook matemático local estilo Jupyter. Backend converte LaTeX para SymPy e resolve simbolicamente (integrais, derivadas, limites). Frontend React com Plotly (2D) e Three.js (3D).',
+                stack: ['Python', 'FastAPI', 'SymPy', 'React', 'LaTeX', 'Plotly', 'Three.js'],
+                challenges: 'Parsing robusto de LaTeX para expressões matemáticas, comunicação eficiente entre backend Python e frontend React, e renderização 3D performática.',
+                results: 'Aplicação funcional que resolve expressões matemáticas simbolicamente e renderiza gráficos 2D/3D interativos. Interface limpa e responsiva.',
+                links: [
+                    { label: 'GitHub', url: 'https://github.com/rossiniroberto52/calc-visualizer' }
+                ]
+            },
+            llmengine: {
+                title: 'LLM Inference Engine from Scratch',
+                subtitle: 'Systems · C++ · LLM · mmap · TinyLlama',
+                problem: 'Entender como LLMs funcionam internamente — attention, KV cache, sampling — implementando um motor de inferência do zero.',
+                solution: 'Motor de inferência em C++ que roda TinyLlama-1.1B via mmap dos pesos. Implementa RoPE, Grouped-Query Attention, KV Cache e sampling top-k/temperatura sem frameworks de ML.',
+                stack: ['C++', 'LLM', 'mmap', 'RoPE', 'GQA', 'KV Cache', 'Systems Programming'],
+                challenges: 'Mapeamento eficiente de pesos de 4.4GB via mmap, implementação correta de RoPE e GQA, e otimização de memory bandwidth para inferência em CPU.',
+                results: 'Engine capaz de gerar texto com TinyLlama-1.1B em CPU com latência aceitável. Compreensão profunda de arquitetura de transformers e otimização de inferência.',
+                links: [
+                    { label: 'GitHub', url: 'https://github.com/rossiniroberto52/llm-model-by-scratch' }
+                ]
+            }
+        };
+
+        function openCaseStudy(id) {
+            const data = caseStudies[id];
+            if (!data) return;
+
+            const lang = document.documentElement.lang.startsWith('pt') ? 'pt' : 'en';
+            const labels = {
+                problem: lang === 'pt' ? 'PROBLEMA' : 'PROBLEM',
+                solution: lang === 'pt' ? 'SOLUÇÃO' : 'SOLUTION',
+                challenges: lang === 'pt' ? 'DESAFIOS' : 'CHALLENGES',
+                results: lang === 'pt' ? 'RESULTADOS' : 'RESULTS',
+            };
+
+            document.getElementById('caseTitle').textContent = data.title;
+            document.getElementById('caseSubtitle').textContent = data.subtitle;
+
+            const body = document.getElementById('caseBody');
+            body.innerHTML = '';
+            ['problem', 'solution', 'challenges', 'results'].forEach(key => {
+                if (data[key]) {
+                    body.innerHTML += `
+                        <div class="case-section">
+                            <h4>${labels[key]}</h4>
+                            <p>${data[key]}</p>
+                        </div>
+                    `;
+                }
+            });
+
+            const tags = document.getElementById('caseTags');
+            tags.innerHTML = (data.stack || []).map(t => `<span>${t}</span>`).join('');
+
+            const links = document.getElementById('caseLinks');
+            links.innerHTML = (data.links || []).map(l => 
+                `<a href="${l.url}" target="_blank" rel="noopener noreferrer">${l.label} &rarr;</a>`
+            ).join('');
+
+            document.getElementById('caseModal').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCaseModal(event) {
+            if (event && event.target !== event.currentTarget) return;
+            document.getElementById('caseModal').style.display = 'none';
+            document.body.style.overflow = '';
+        }
+
+        // Close case modal with Escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeCaseModal();
+        });
     </script>
 
     <script>
@@ -1152,6 +1428,10 @@
                 "t5.date": "Início",
                 "t5.title": "Estudos Autônomos",
                 "t5.desc": "Desenvolvimento dos fundamentos de lógica de programação e primeiros projetos práticos em Java e automação.",
+                "t6.date": "12/2026 - Presente",
+                "t6.title": "Estagiário de Suporte de TI",
+                "t6.company": "CREMEPE",
+                "t6.desc": "Suporte técnico de infraestrutura e atendimento a usuários. Gestão de ativos de TI, manutenção de rede, configuração de estações de trabalho e suporte remoto/presencial.",
                 "projects.h2": "Projetos Selecionados",
                 "p1.desc": "Backend para plataforma educacional digital. Arquitetura robusta utilizando Java, Spring Boot e PostgreSQL. Integração de APIs e modelagem de banco de dados.",
                 "p2.desc": "Engine 2D desenvolvida do zero (from scratch) em C++. Foco em arquitetura de baixo nível, gerenciamento manual de memória, loop de jogo otimizado e renderização de sprites.",
@@ -1179,11 +1459,16 @@
                                 "c2.desc": 'Desenvolvido do zero em menos de 48 horas por uma equipe de 5 pessoas sob o tema global "Mask/Máscara".',
                                 "c3.title": "Certificado de Efetivação e Posse",
                                 "c3.desc": "Certificado de posse como membro efetivo da Empresa Júnior UNICAP em 2026, reconhecendo a trajetória e compromisso com a instituição.",
+                                "c4.title": "Estágio de Suporte de TI - CREMEPE",
+                                "c4.desc": "Estágio em suporte técnico de TI: infraestrutura, atendimento a usuários, gestão de ativos, manutenção de rede e configuração de estações de trabalho.",
                                 "cert.emissor": "Emissor:",
                                 "cert.project": "Projeto:",
                                 "tag.gamedev": "Game Dev",
                                 "tag.equipe": "Trabalho em Equipe",
                                 "tag.pressao": "Alta Pressão",
+                                "tag.ti": "Suporte TI",
+                                "tag.infra": "Infraestrutura",
+                                "tag.estagio": "Estágio",
                                 "link.certvalidate": "Validar Certificado Original &rarr;",
                                 "skills.h2": "Arsenal Técnico",
                                 "sk1.h3": "Main Stack (Profissional)",
@@ -1303,6 +1588,10 @@
                 "t5.date": "Start",
                 "t5.title": "Self-Directed Studies",
                 "t5.desc": "Development of programming logic fundamentals and first practical projects in Java and automation.",
+                "t6.date": "12/2026 - Present",
+                "t6.title": "IT Support Intern",
+                "t6.company": "CREMEPE",
+                "t6.desc": "Technical infrastructure support and user assistance. IT asset management, network maintenance, workstation configuration, and remote/on-site support.",
                 "projects.h2": "Selected Projects",
                 "p1.desc": "Backend for a digital education platform. Robust architecture using Java, Spring Boot, and PostgreSQL. API integration and database modeling.",
                 "p2.desc": "2D engine built from scratch in C++. Focused on low-level architecture, manual memory management, an optimized game loop, and sprite rendering.",
@@ -1330,11 +1619,16 @@
                 "c2.desc": 'Built from scratch in under 48 hours by a 5-person team under the global theme "Mask".',
                 "c3.title": "Confirmation of Appointment and Possession",
                 "c3.desc": "Certificate of possession as a regular member of the Student Company UNICAP in 2026, recognizing the trajectory and commitment to the institution.",
+                "c4.title": "IT Support Internship - CREMEPE",
+                "c4.desc": "IT technical support internship: infrastructure, user assistance, asset management, network maintenance, and workstation configuration.",
                 "cert.emissor": "Issuer:",
                 "cert.project": "Project:",
                 "tag.gamedev": "Game Dev",
                 "tag.equipe": "Teamwork",
                 "tag.pressao": "High Pressure",
+                "tag.ti": "IT Support",
+                "tag.infra": "Infrastructure",
+                "tag.estagio": "Internship",
                 "link.certvalidate": "Validate Original Certificate &rarr;",
                 "skills.h2": "Technical Arsenal",
                 "sk1.h3": "Main Stack (Professional)",
